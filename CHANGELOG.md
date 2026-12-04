@@ -1,6 +1,11 @@
 CHANGELOG
 =========
 
+0.10.1
+------
+
+* Fix the query parameter of the `lastEventId` option of the Twig `mercure()` function for Mercure protocol 1.0 hubs: it is now `last_event_id`, as `lastEventID` and `Last-Event-ID` are ignored by these hubs
+
 0.10.0
 ------
 
